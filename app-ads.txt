@@ -1,0 +1,11 @@
+# app-ads.txt - lines starting with # are notes and are ignored.
+# Paste each network's lines below its note. Copy them exactly, one per line.
+
+# 1) AppLovin: AppLovin dashboard > Account > General > App-ads.txt Info
+
+
+# 2) Google AdMob: AdMob > Apps > app-ads.txt (your line starts with google.com, pub-...)
+
+
+# 3) Unity Ads: your Unity Ads dashboard (search for "app-ads.txt")
+
